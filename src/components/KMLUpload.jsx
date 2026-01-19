@@ -116,7 +116,7 @@ function KMLUpload() {
 
       // Call backend API
       //gee -> gee(lat, lon) -> tier
-      const response = await fetch('http://localhost:3001/api/estimate-carbon', {
+      const response = await fetch('https://cc-backend-b6t4.onrender.com/estimate-carbon', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
